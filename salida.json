@@ -1,0 +1,26 @@
+[
+  {
+    "id": 101,
+    "nombre": "Ana",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 95
+      },
+      {
+        "materia": "Ciencias",
+        "nota": 92
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "nombre": "Luis",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 88
+      }
+    ]
+  }
+]
