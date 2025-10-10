@@ -10,6 +10,10 @@
       {
         "materia": "Ciencias",
         "nota": 92
+      },
+      {
+        "materia": "Historia",
+        "nota": 85
       }
     ]
   },
@@ -20,6 +24,1146 @@
       {
         "materia": "Historia",
         "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "nombre": "Carlos",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 78
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "nombre": "María",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "nombre": "Pedro",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 83
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "nombre": "Sofía",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 96
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "nombre": "Andrés",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 87
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "nombre": "Valentina",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 91
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "nombre": "Diego",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 79
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "nombre": "Laura",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 84
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "nombre": "Juan",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 93
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "nombre": "Camila",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 89
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "nombre": "Santiago",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 97
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "nombre": "Daniela",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "nombre": "Nicolás",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "nombre": "Isabella",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 85
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "nombre": "Mariana",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 92
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "nombre": "Esteban",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 94
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "nombre": "Paula",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 87
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "nombre": "David",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 82
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "nombre": "Lucía",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 91
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "nombre": "Mateo",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 89
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "nombre": "Valeria",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "nombre": "Samuel",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 93
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "nombre": "Martina",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "nombre": "Tomás",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 84
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "nombre": "Elena",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 86
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "nombre": "Julian",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 95
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "nombre": "Carolina",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 91
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "nombre": "Fernando",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 80
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "nombre": "Emilia",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 97
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "nombre": "Gabriel",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 83
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "nombre": "Manuela",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 92
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "nombre": "Emilio",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 85
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "nombre": "Renata",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "nombre": "Sebastián",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 93
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "nombre": "Salomé",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 82
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "nombre": "Simón",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "nombre": "Antonia",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "nombre": "Agustín",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 86
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "nombre": "Alicia",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 89
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "nombre": "Benjamín",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 94
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "nombre": "Clara",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 91
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "nombre": "Dilan",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "nombre": "Eva",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 84
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "nombre": "Fabio",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "nombre": "Gina",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 96
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "nombre": "Hugo",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 85
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "nombre": "Irene",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 87
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "nombre": "Javier",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 92
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "nombre": "Karen",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 83
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "nombre": "Leandro",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 89
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "nombre": "Mónica",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 94
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "nombre": "Natalia",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 95
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "nombre": "Óscar",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "nombre": "Pablo",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 91
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "nombre": "Raúl",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 80
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "nombre": "Sandra",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 87
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "nombre": "Tatiana",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "nombre": "Ulises",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 86
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "nombre": "Vanessa",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 85
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "nombre": "Wilmer",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 93
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "nombre": "Ximena",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 92
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "nombre": "Yahir",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 84
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "nombre": "Zulema",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 95
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "nombre": "Aaron",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 89
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "nombre": "Beatriz",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "nombre": "Cristian",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "nombre": "Diana",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 87
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "nombre": "Edwin",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 91
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "nombre": "Flor",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 94
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "nombre": "Gustavo",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 85
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "nombre": "Helena",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 93
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "nombre": "Ivan",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 82
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "nombre": "Jessica",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "nombre": "Kevin",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "nombre": "Lina",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 91
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "nombre": "Marco",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 85
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "nombre": "Nina",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 89
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "nombre": "Oscar",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 84
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "nombre": "Patricia",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 93
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "nombre": "Ricardo",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 97
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "nombre": "Sara",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "nombre": "Tomas",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 94
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "nombre": "Uriel",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 82
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "nombre": "Valery",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 89
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "nombre": "Wendy",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 92
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "nombre": "Xavier",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "nombre": "Yaneth",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 86
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "nombre": "Zamir",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 191,
+    "nombre": "Andrea",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 87
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "nombre": "Bryan",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 85
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "nombre": "Catalina",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 93
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "nombre": "Dario",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 89
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "nombre": "Estela",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 91
+      }
+    ]
+  },
+  {
+    "id": 196,
+    "nombre": "Felipe",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 94
+      }
+    ]
+  },
+  {
+    "id": 197,
+    "nombre": "Gloria",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 82
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "nombre": "Héctor",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 85
+      }
+    ]
+  },
+  {
+    "id": 199,
+    "nombre": "Ivana",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "nombre": "Julieta",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "nombre": "Roberto",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 92
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "nombre": "Susana",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 84
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "nombre": "Teodoro",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 95
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "nombre": "Ursula",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 93
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "nombre": "Víctor",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 87
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "nombre": "Walter",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "nombre": "Xenia",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 91
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "nombre": "Yago",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 89
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "nombre": "Zara",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 88
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "nombre": "Alberto",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 86
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "nombre": "Beatriz",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 94
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "nombre": "Carlos",
+    "calificaciones": [
+      {
+        "materia": "Matemáticas",
+        "nota": 93
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "nombre": "Dolores",
+    "calificaciones": [
+      {
+        "materia": "Inglés",
+        "nota": 90
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "nombre": "Elena",
+    "calificaciones": [
+      {
+        "materia": "Ciencias",
+        "nota": 87
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "nombre": "Fernando",
+    "calificaciones": [
+      {
+        "materia": "Arte",
+        "nota": 92
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "nombre": "Gerardo",
+    "calificaciones": [
+      {
+        "materia": "Historia",
+        "nota": 89
       }
     ]
   }
